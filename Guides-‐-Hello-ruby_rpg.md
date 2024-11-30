@@ -83,7 +83,7 @@ You might notice a new _imported folder. This contains a mirror of our project t
 
 Materials are used to hold information used during the rendering of a mesh. Start by pasting the following code:
 ```
-  material = Engine::Material.new(Engine::Shader.new('./shaders/mesh_vertex.glsl', './shaders/mesh_frag.glsl'))
+  material = Engine::Material.new(Engine::Shader.default)
   material.set_texture("image", Engine::Texture.for(ASSETS_DIR + "/chessboard.png").texture)
   material.set_texture("normalMap", Engine::Texture.for(ASSETS_DIR + "/brick_normal.png").texture)
   material.set_float("diffuseStrength", 0.5)
