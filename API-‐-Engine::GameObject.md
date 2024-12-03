@@ -96,7 +96,7 @@ Converts a direction `Vector` in local space to world space. This is different f
 `local`: The direction `Vector` to convert. This should have 3 coordinates.
 
 ### `destroy!`
-Marks the object for destruction. It will then be destroyed at the end of the frame along with any children recursively and all `components`.
+Marks the object for destruction. It will then be destroyed at the end of the frame along with any children recursively and all `components`. When an object is destroyed, all the methods except `destroyed?` are replaced with a method that raises an exception. This prevents accessing data on destroyed objects or trying to use them in any way.
 
 ### `destroyed?`
 Checks if this object is scheduled for deletion.
