@@ -1,4 +1,4 @@
-## What is a GameObject?
+## What is an `Engine::GameObject`?
 
 All entities in the game are game objects. You can think of them a bit like you would think of an element in the DOM of a browser. You can move them around, add behaviour and add children.
 
