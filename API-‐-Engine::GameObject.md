@@ -7,7 +7,7 @@ They have `pos`, `rotation` and `scale` to locate them in the scene. They also f
 The game object also has `components`. These are classes that inherit from `Engine::Component` the describe the behaviour of the object. They will be destroyed along with the object. This is where the majority of the programming you will do will be. There are various important components you can choose from to get started but most you will wrtie yourself for your own needs.
 
 ## API
-### `self.objects'
+### `self.objects`
 An `Array` of `Engine::GameObject`. This is updated when new objects are created or when objects are destroyed.
 
 ### `self.destroy_all`
