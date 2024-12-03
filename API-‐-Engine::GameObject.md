@@ -35,7 +35,7 @@ All the objects that are scheduled for deletion.
 ### `pos`
 The position of the object relative to the parent as a `Vector` with 3 components.
 
-### `pos=`
+### `pos=(pos)`
 Sets the position of the object relative to the parent.
 
 `pos`: The `Vector` to set the position to. Should have 3 components (x, y and z).
@@ -43,7 +43,7 @@ Sets the position of the object relative to the parent.
 ### `rotation`
 The orientation of the object relative to the parent. This is an `Engine::Quaternion`.
 
-### `rotation=`
+### `rotation=(rotation)`
 Sets the rotation of the object relative to the parent. 
 
 `rotation`: The `Engine::Quaternion` to set the rotation to relative to the parent. 
@@ -51,7 +51,7 @@ Sets the rotation of the object relative to the parent.
 ### `scale`
 The scale of the object relative to the pareent. This is a `Vector` with 3 components.
 
-### `scale=`
+### `scale=(scale)`
 Sets the scale of the object relative to the parent.
 
 `scale`: The `Vector` to set the scale to relative to the parent.
@@ -68,7 +68,7 @@ An `Array` of `Engine::Component` that are attached to this object. Each `Engine
 ### `parent`
 The `Engine::GameObject` that is the parent of this object. Position, rotation and scale are relative to the position, rotation and scale of the parent. When the parent is destroyed, so is this object.
 
-### `parent=`
+### `parent=(parent)`
 Sets the parent. This will also remove this game object from the list of the children of the old parent as it is no longer a child of that object.
 
 `parent`: The `Engine::GameObject` for the new parent. This can be `nil` to make the object exist in world space.
@@ -76,22 +76,22 @@ Sets the parent. This will also remove this game object from the list of the chi
 ### `children`
 A `Set` containing all `Engine::GameObject` instances that have their `parent` as this object. 
 
-### `add_child`
+### `add_child(child)`
 Adds a child to the `Set` of `children`. This also updates the parent of the `Engine::GameObject` passed in.
 
 `child`: The child to add to the `Set` of `children`.
 
-### `world_to_local_coordinate`
+### `world_to_local_coordinate(world)`
 Converts a point in world space to this object's local space. For example an object at [100, 0, 0] would see the point [50, 50, 50] as [-50, 50, 50].
 
 `world`: The `Vector` to convert. It should have 3 coordinates.
 
-### `local_to_weorld_coordinate`
+### `local_to_weorld_coordinate(local)`
 Converts a point in this object's local space to world space. For example an object at [100, 0, 0] would convert the point [50, 50, 50] to [150, 50, 50].
 
 `local`: The `Vector` to convert. It should have 3 coordinates.
 
-### `local_to_world_direction`
+### `local_to_world_direction(local)`
 Converts a direction `Vector` in local space to world space. This is different from converting a coordinate as the position must be decremented.
 
 `local`: The direction `Vector` to convert. This should have 3 coordinates.
