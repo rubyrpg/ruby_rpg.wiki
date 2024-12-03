@@ -1,5 +1,4 @@
 ## What is an `Engine::GameObject`?
-
 All entities in the game are game objects. You can think of them a bit like you would think of an element in the DOM of a browser. You can move them around, add behaviour and add children.
 
 They have `pos`, `rotation` and `scale` to locate them in the scene. They also form a hierachy of children and parents. A child will have position, rotation and scale relative to that of it's parent (and recursively up the tree). This means if you have an object at [0, 100, 0] with a child at [100, 0, 0], then the child will be at [100, 100, 0] in world coordinates as its posiiton is expressed in the local coordinates of its parent. This nesting helps solve all sorts of useful problems. 
