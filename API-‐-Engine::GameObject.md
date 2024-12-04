@@ -100,3 +100,8 @@ Marks the object for destruction. It will then be destroyed at the end of the fr
 
 ### `destroyed?`
 Checks if this object is destroyed and cannot be used.
+
+
+***
+
+https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/game_object.rb
