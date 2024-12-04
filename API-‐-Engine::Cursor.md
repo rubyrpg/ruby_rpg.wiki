@@ -24,3 +24,8 @@ The current input mode. This is a hash of either `:enable`, `:disable` or `:hide
 
 ### `self.restore_input_mode(original)`
 Alias for `set_input_mode`.
+
+
+***
+
+https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/cursor.rb
