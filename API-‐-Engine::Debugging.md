@@ -12,3 +12,8 @@ Wraps a block in debugging code for opengl. This allows for parsing of error mes
 
 ### `self.print_opengl_version`
 Prints the current opengl implementation versions. Useful for understanding issues in shaders and other rendering bugs.
+
+
+***
+
+https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/debugging.rb
