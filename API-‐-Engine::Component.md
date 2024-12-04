@@ -39,3 +39,7 @@ Mark the component for destruction at the end of this frame. When destroyed all 
 ## `destroyed?`
 Checks if this component has been destroyed.
 
+
+***
+
+https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/component.rb
