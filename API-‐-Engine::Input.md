@@ -20,7 +20,7 @@ Checks if a keyboard or mouse button was released this frame. This will only be 
 ### `self.mouse_pos`
 The `Vector` representing the mouse position in pixels. This has 2 coordinates. `[0, 0]` is in the bottom left.
 
-### `self.mouse_delta
+### `self.mouse_delta`
 How many pixels the mouse pointer has moved in the last frame. This is still correct even when the cursor is disabled or hidden. Useful for first person camera controls.
 
 ***
