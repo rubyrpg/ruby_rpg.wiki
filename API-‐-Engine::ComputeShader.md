@@ -9,7 +9,27 @@ Compute shaders also take different kinds of parameters. They have location para
 ### Constructor
 `compute_shader`: The path to the compute shader.
 
+### `dispatch(x, y, z, floats: {}, textures: [], ints: {}, vec3s: {}, vec4s: {}, mat4s: {})`
+Execute the compute shader with given work group size and uniforms.
+
+`x`: The integer `x` size of the work group, must be `>= 1`.
+
+`y`: The integer `y` size of the work group, must be `>= 1`.
+
+`z`: The integer `z` size of the work group, must be `>= 1`.
+
+`floats`: Hash of float uniforms to be used in the dispatch.
+
+`textures`: Array of textures for use in texture layouts.
+
+`ints`: Hash of integer uniforms to be used in the dispatch.
+
+`vec3s`: Hash of vec3 uniforms to be used in the dispatch.
+
+`vec4s`: Hash of vec4 uniforms to be used in the dispatch.
+
+`mat4s`: Hash of mat4 uniforms to be used in the dispatch. 
 
 ***
 
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/shader.rb
+https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/compute_shader.rb
