@@ -1,6 +1,34 @@
 # [Engine::Font](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/font.rb)
 
-Used for text rendering via `Engine::Components::UIFontRenderer` or `Engine::Components::FontRenderer`. Uses metadata and texture atlas generated at import time.
+Used for text rendering via `Engine::Components::UI::FontRenderer` (UI text) or `Engine::Components::FontRenderer` (3D text). Uses metadata and texture atlas generated at import time.
+
+## Importing Fonts
+
+1. Place a `.ttf` font file in your assets folder:
+   ```
+   assets/
+     fonts/
+       my_font.ttf
+   ```
+
+2. Run the importer:
+   ```bash
+   bundle exec import assets
+   ```
+
+3. The importer generates a texture atlas and metrics file:
+   ```
+   assets/
+     _imported/
+       fonts/
+         my_font.png   # 1024x1024 texture atlas (16x16 grid of characters)
+         my_font.json  # Character width metrics
+   ```
+
+4. Load the font using the original `.ttf` path (the engine finds the imported files automatically):
+   ```ruby
+   font = Engine::Font.create(font_file_path: "assets/fonts/my_font.ttf")
+   ```
 
 ---
 
@@ -20,9 +48,11 @@ Pixels per character cell in the atlas.
 
 ---
 
-## Constructor
+## Class Methods
 
-### `Font.new(font_file_path)` → Font
+### `Font.create(font_file_path:)` → Font
+
+Factory method. **Do not use `.new()` directly** - Font uses the Serializable pattern.
 
 **Parameters:**
 - `font_file_path` (String) - Path to font file relative to game root. Used to locate imported atlas and metrics.
