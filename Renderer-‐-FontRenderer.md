@@ -13,7 +13,7 @@ Engine::Components::FontRenderer.create(
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
-| `font` | Font | The font to use (see [Font](API-‐-Engine%3A%3AFont)) |
+| `font` | Font | The font to use (see [Font](Core-‐-Font)) |
 | `string` | String | The text to display |
 
 ## Methods
@@ -28,5 +28,5 @@ font_renderer.update_string("Score: #{score}")
 
 ## Notes
 
-- Font must be imported first (see [Font](API-‐-Engine%3A%3AFont))
+- Font must be imported first (see [Font](Core-‐-Font))
 - For UI text, use `UI::FontRenderer` instead

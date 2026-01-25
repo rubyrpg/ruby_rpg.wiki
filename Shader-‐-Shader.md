@@ -1,6 +1,6 @@
 # [Engine::Shader](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/shader.rb)
 
-**TL;DR:** Use `Engine::Shader.default` for most 3D objects. Create a [Material](API-‐-Engine%3A%3AMaterial) with it, set textures/colours, attach to a `MeshRenderer`. Done.
+**TL;DR:** Use `Engine::Shader.default` for most 3D objects. Create a [Material](Core-‐-Material) with it, set textures/colours, attach to a `MeshRenderer`. Done.
 
 ---
 
@@ -47,11 +47,11 @@ material.set_float("shininess", 32)   uniform float shininess;
 material.set_vec3("lightPos", v)   uniform vec3 lightPos;
 ```
 
-A [Material](API-‐-Engine%3A%3AMaterial) is essentially a shader + a collection of uniforms. The shader defines what uniforms it expects, and the material provides the values.
+A [Material](Core-‐-Material) is essentially a shader + a collection of uniforms. The shader defines what uniforms it expects, and the material provides the values.
 
 ## How It Fits Together
 
-1. Your game creates a [Material](API-‐-Engine%3A%3AMaterial) with a Shader
+1. Your game creates a [Material](Core-‐-Material) with a Shader
 2. You set uniforms on the material (textures, colours, numbers)
 3. A `MeshRenderer` sends the mesh and uniforms to the GPU
 4. The vertex shader runs on every vertex, positioning the triangles

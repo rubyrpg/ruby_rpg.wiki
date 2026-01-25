@@ -1,6 +1,6 @@
 # [Engine::Components::UI::Flex](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/ui/flex.rb)
 
-Flexbox-like layout container. Requires a [UI::Rect](Component-‐-UI::Rect) on the same GameObject.
+Flexbox-like layout container. Requires a [UI::Rect](UI-‐-Rect) on the same GameObject.
 
 ```ruby
 Engine::Components::UI::Flex.create(

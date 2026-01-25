@@ -19,6 +19,6 @@ Engine::Components::MeshRenderer.create(
 
 ## Notes
 
-- See [Mesh](API-‐-Engine%3A%3AMesh) for loading meshes
-- See [Material](API-‐-Engine%3A%3AMaterial) for creating materials
-- For simple shapes, use [StandardObjects](API-‐-Engine%3A%3AStandardObjects) instead
+- See [Mesh](Core-‐-Mesh) for loading meshes
+- See [Material](Core-‐-Material) for creating materials
+- For simple shapes, use [StandardObjects](Core-‐-StandardObjects) instead

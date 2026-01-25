@@ -66,4 +66,4 @@ Engine::GameObject.create(
 ## Notes
 
 - Root UI elements use screen dimensions as parent
-- Combine with [UI::Flex](Component-‐-UI::Flex) for flexbox layouts
+- Combine with [UI::Flex](UI-‐-Flex) for flexbox layouts

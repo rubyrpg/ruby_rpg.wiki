@@ -21,7 +21,7 @@ When rendering, you need three things:
 ## What's in a Material?
 
 A Material contains:
-1. **A [Shader](API-‐-Engine::Shader)** - The GPU program that does the actual rendering
+1. **A [Shader](Shader-‐-Shader)** - The GPU program that does the actual rendering
 2. **Uniforms** - Values the shader reads (textures, numbers, colours)
 
 Think of it like this: the Shader is a recipe, and the Material provides the ingredients.
