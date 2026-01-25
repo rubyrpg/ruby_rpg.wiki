@@ -16,18 +16,25 @@
 <details>
 <summary><strong>Components</strong></summary>
 
-<ul>
-<li><a href="Component-‐-PerspectiveCamera">PerspectiveCamera</a></li>
-<li><a href="Component-‐-OrthographicCamera">OrthographicCamera</a></li>
-<li><a href="Component-‐-DirectionLight">DirectionLight</a></li>
-<li><a href="Component-‐-PointLight">PointLight</a></li>
-<li><a href="Component-‐-SpotLight">SpotLight</a></li>
-<li><a href="Component-‐-MeshRenderer">MeshRenderer</a></li>
-<li><a href="Component-‐-SpriteRenderer">SpriteRenderer</a></li>
-<li><a href="Component-‐-FontRenderer">FontRenderer</a></li>
-<li><a href="Component-‐-AudioSource">AudioSource</a></li>
-<li><a href="Component-‐-Rigidbody">Rigidbody</a></li>
-</ul>
+**Audio**
+- [AudioSource](Component-‐-AudioSource)
+
+**Cameras**
+- [OrthographicCamera](Component-‐-OrthographicCamera)
+- [PerspectiveCamera](Component-‐-PerspectiveCamera)
+
+**Lighting**
+- [DirectionLight](Component-‐-DirectionLight)
+- [PointLight](Component-‐-PointLight)
+- [SpotLight](Component-‐-SpotLight)
+
+**Physics**
+- [Rigidbody](Component-‐-Rigidbody)
+
+**Rendering**
+- [FontRenderer](Component-‐-FontRenderer)
+- [MeshRenderer](Component-‐-MeshRenderer)
+- [SpriteRenderer](Component-‐-SpriteRenderer)
 
 </details>
 
@@ -58,9 +65,9 @@
 
 <ul>
 <li><a href="Shader-‐-default">default</a></li>
-<li><a href="Shader-‐-vertex_lit">vertex_lit</a></li>
 <li><a href="Shader-‐-instanced_sprite">instanced_sprite</a></li>
 <li><a href="Shader-‐-lighting-mixin">lighting mixin</a></li>
+<li><a href="Shader-‐-vertex_lit">vertex_lit</a></li>
 </ul>
 
 </details>
