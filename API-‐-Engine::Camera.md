@@ -20,6 +20,12 @@ Engine::GameObject.create(
     )
   ]
 )
+
+# Get the current camera's GameObject position
+Engine::Camera.instance.game_object.pos
+
+# Get the view matrix for rendering calculations
+Engine::Camera.instance.view_matrix
 ```
 
 ---
