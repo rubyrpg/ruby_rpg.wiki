@@ -2,6 +2,8 @@
 
 [Installation](Installation)
 
+[Serialization](Serialization)
+
 <details>
 <summary><strong>API</strong></summary>
 
