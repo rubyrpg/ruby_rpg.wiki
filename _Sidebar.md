@@ -16,13 +16,16 @@
 </details>
 
 <details>
-<summary><strong>Components</strong></summary>
+<summary><strong>Audio</strong></summary>
 
-**Audio**
-- [AudioSource](Component-‐-AudioSource)
+- [AudioSource](Audio-‐-AudioSource)
 
-**Physics**
-- [Rigidbody](Component-‐-Rigidbody)
+</details>
+
+<details>
+<summary><strong>Physics</strong></summary>
+
+- [Rigidbody](Physics-‐-Rigidbody)
 
 </details>
 
