@@ -36,6 +36,10 @@
 - [MeshRenderer](Component-‐-MeshRenderer)
 - [SpriteRenderer](Component-‐-SpriteRenderer)
 
+**UI**
+- [UI::Flex](Component-‐-UI%3A%3AFlex)
+- [UI::Rect](Component-‐-UI%3A%3ARect)
+
 </details>
 
 <details>
