@@ -2,6 +2,35 @@
 
 Controls cursor visibility and behaviour. Hide for custom pointers, disable for FPS camera controls.
 
+## Example: FPS Camera with Pause Menu
+
+```ruby
+class FPSController < Engine::Component
+  serialize :sensitivity
+
+  def awake
+    @paused = false
+    Engine::Cursor.disable  # Lock cursor for camera control
+  end
+
+  def update(delta_time)
+    # Toggle pause with Escape
+    if Input.key_down?(GLFW::KEY_ESCAPE)
+      @paused = !@paused
+      @paused ? Engine::Cursor.enable : Engine::Cursor.disable
+    end
+
+    return if @paused
+
+    # Rotate camera based on mouse movement
+    delta = Input.mouse_delta
+    game_object.rotation *= Quaternion.from_euler(
+      Vector[-delta[1] * sensitivity, -delta[0] * sensitivity, 0]
+    )
+  end
+end
+```
+
 ---
 
 ## Class Methods
