@@ -5,6 +5,15 @@
 [Serialization](Serialization)
 
 <details>
+<summary><strong>Guides</strong></summary>
+
+<ul>
+<li><a href="Guides-‐-Hello-ruby_rpg">Hello ruby_rpg</a></li>
+</ul>
+
+</details>
+
+<details>
 <summary><strong>API</strong></summary>
 
 <ul>
@@ -34,15 +43,6 @@
 <li><a href="Shader-‐-vertex_lit">vertex_lit</a></li>
 <li><a href="Shader-‐-instanced_sprite">instanced_sprite</a></li>
 <li><a href="Shader-‐-lighting-mixin">lighting mixin</a></li>
-</ul>
-
-</details>
-
-<details>
-<summary><strong>Guides</strong></summary>
-
-<ul>
-<li><a href="Guides-‐-Hello-ruby_rpg">Hello ruby_rpg</a></li>
 </ul>
 
 </details>
