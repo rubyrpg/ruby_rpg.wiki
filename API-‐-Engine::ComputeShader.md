@@ -1,4 +1,4 @@
-# Engine::ComputeShader
+# [Engine::ComputeShader](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/compute_shader.rb)
 
 GLSL compute shaders for massively parallel GPU computation. Unlike vertex/fragment shaders, not bound to geometry - you control invocation count.
 
@@ -32,6 +32,3 @@ Executes the compute shader.
 - `vec4s` (Hash) - Vec4 uniforms. Default: `{}`
 - `mat4s` (Hash) - Mat4 uniforms. Default: `{}`
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/compute_shader.rb

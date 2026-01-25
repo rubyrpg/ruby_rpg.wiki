@@ -1,4 +1,4 @@
-# Engine::GameObject
+# [Engine::GameObject](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/game_object.rb)
 
 All entities in the game are game objects. You can think of them like DOM elements - you can move them around, add behaviour, and nest children.
 
@@ -155,6 +155,3 @@ Marks for destruction at end of frame. Destroys children and components recursiv
 
 Returns `true` if object has been destroyed.
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/game_object.rb

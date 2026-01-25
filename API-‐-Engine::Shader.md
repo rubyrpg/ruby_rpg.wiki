@@ -1,4 +1,4 @@
-# Engine::Shader
+# [Engine::Shader](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/shader.rb)
 
 Manages GLSL shader programs that run on the GPU. Handles loading, compilation, uploading, and uniform management.
 
@@ -72,6 +72,3 @@ Creates a custom shader from GLSL files.
 - `vertex_path` (String) - Path to vertex shader file
 - `fragment_path` (String) - Path to fragment shader file
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/shader.rb

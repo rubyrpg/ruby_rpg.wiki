@@ -1,4 +1,4 @@
-# Engine::Screenshoter
+# [Engine::Screenshoter](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/screenshoter.rb)
 
 Programmatic screenshot capture at end of frame.
 
@@ -20,6 +20,3 @@ Engine::Screenshoter.screenshot do |png|
 end
 ```
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/screenshoter.rb

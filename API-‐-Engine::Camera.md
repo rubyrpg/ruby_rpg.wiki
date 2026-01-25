@@ -1,4 +1,4 @@
-# Engine::Camera
+# [Engine::Camera](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/camera.rb)
 
 Singleton that holds a reference to the active camera component. The actual camera implementations are components:
 
@@ -43,6 +43,3 @@ Sets which camera renders the scene. Called automatically when a camera componen
 **Parameters:**
 - `value` (PerspectiveCamera | OrthographicCamera) - The new active camera
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/camera.rb

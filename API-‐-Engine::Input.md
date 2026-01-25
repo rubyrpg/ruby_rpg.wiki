@@ -1,4 +1,4 @@
-# Engine::Input
+# [Engine::Input](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/input.rb)
 
 Module for reading keyboard and mouse state. Tracks button presses, releases, and cursor position.
 
@@ -39,6 +39,3 @@ Mouse position in pixels (2 components). `[0, 0]` is bottom-left.
 
 Pixels moved since last frame (2 components). Works even when cursor is disabled/hidden. Useful for FPS camera controls.
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/input.rb

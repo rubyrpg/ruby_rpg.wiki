@@ -1,4 +1,4 @@
-# Engine::Material
+# [Engine::Material](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/material.rb)
 
 Holds all rendering data for a mesh, sprite, text, or UI element. Contains a shader plus per-frame uniforms (textures, colours, values) that the shader reads at runtime.
 
@@ -55,6 +55,3 @@ Sets a texture uniform.
 - `name` (String) - Uniform name as defined in GLSL
 - `value` (Texture) - `Engine::Texture` instance
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/material.rb

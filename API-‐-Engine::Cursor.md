@@ -1,4 +1,4 @@
-# Engine::Cursor
+# [Engine::Cursor](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/cursor.rb)
 
 Controls cursor visibility and behaviour. Hide for custom pointers, disable for FPS camera controls.
 
@@ -38,6 +38,3 @@ Alias for `set_input_mode`.
 **Parameters:**
 - `mode` (Symbol) - Mode to restore
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/cursor.rb

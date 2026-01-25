@@ -1,4 +1,4 @@
-# Engine::Component
+# [Engine::Component](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/component.rb)
 
 Base class for all game behaviour. Attach components to `Engine::GameObject` instances to define what they do. Subclass this for your own implementations.
 
@@ -94,6 +94,3 @@ Marks for destruction at end of frame. After destruction, all methods except `de
 
 Returns `true` if component has been destroyed.
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/component.rb

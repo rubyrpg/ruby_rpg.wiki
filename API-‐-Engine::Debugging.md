@@ -1,4 +1,4 @@
-# Engine::Debugging
+# [Engine::Debugging](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/debugging.rb)
 
 Diagnostic and logging utilities.
 
@@ -21,6 +21,3 @@ Wraps a block with OpenGL error checking. Helps surface hidden GL errors that wo
 
 Prints OpenGL version info. Useful for shader compatibility debugging.
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/debugging.rb

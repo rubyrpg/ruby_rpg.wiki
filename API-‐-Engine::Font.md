@@ -1,4 +1,4 @@
-# Engine::Font
+# [Engine::Font](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/font.rb)
 
 Used for text rendering via `Engine::Components::UIFontRenderer` or `Engine::Components::FontRenderer`. Uses metadata and texture atlas generated at import time.
 
@@ -44,6 +44,3 @@ Character positions based on font metrics (spacing, size, line height).
 
 **Returns:** Array of `[x, y]` offset pairs
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/font.rb

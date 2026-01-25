@@ -1,4 +1,4 @@
-# Engine::Quaternion
+# [Engine::Quaternion](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/quaternion.rb)
 
 Mathematical representation of 3D rotation. Avoids gimbal lock issues that euler angles have. Combine rotations by multiplication.
 
@@ -65,6 +65,3 @@ Converts to euler angles (degrees). May produce unexpected values due to multipl
 
 Returns axis-angle representation. Vector direction is axis, magnitude is angle in degrees. Useful for angular velocity.
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/quaternion.rb

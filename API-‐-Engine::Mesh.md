@@ -1,4 +1,4 @@
-# Engine::Mesh
+# [Engine::Mesh](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/mesh.rb)
 
 Contains geometry data for rendering: vertices, texture coordinates, normals, tangents, and colours. Also stores triangle indices. Data is pre-generated at import time and formatted for direct GPU upload.
 
@@ -15,6 +15,3 @@ Loads a mesh from imported data. Results are cached.
 
 **Returns:** `Engine::Mesh`
 
----
-
-https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/mesh.rb
