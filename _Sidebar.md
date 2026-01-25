@@ -5,15 +5,6 @@
 [Serialization](Serialization)
 
 <details>
-<summary><strong>Rendering</strong></summary>
-
-<ul>
-<li><a href="Rendering-‐-Pipeline-Overview">Pipeline Overview</a></li>
-</ul>
-
-</details>
-
-<details>
 <summary><strong>Guides</strong></summary>
 
 <ul>
@@ -27,10 +18,6 @@
 
 **Audio**
 - [AudioSource](Component-‐-AudioSource)
-
-**Cameras**
-- [OrthographicCamera](Component-‐-OrthographicCamera)
-- [PerspectiveCamera](Component-‐-PerspectiveCamera)
 
 **Lighting**
 - [DirectionLight](Component-‐-DirectionLight)
@@ -84,6 +71,17 @@
 <li><a href="PostProcessing-‐-SSAOEffect">SSAOEffect</a></li>
 <li><a href="PostProcessing-‐-SSREffect">SSREffect</a></li>
 <li><a href="PostProcessing-‐-TintEffect">TintEffect</a></li>
+</ul>
+
+</details>
+
+<details>
+<summary><strong>Rendering</strong></summary>
+
+<ul>
+<li><a href="Rendering-‐-Pipeline-Overview">Pipeline Overview</a></li>
+<li><a href="Rendering-‐-OrthographicCamera">OrthographicCamera</a></li>
+<li><a href="Rendering-‐-PerspectiveCamera">PerspectiveCamera</a></li>
 </ul>
 
 </details>
