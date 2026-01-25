@@ -30,22 +30,20 @@
 </details>
 
 <details>
-<summary><strong>API</strong></summary>
+<summary><strong>Core</strong></summary>
 
-<ul>
-<li><a href="API-‐-Engine%3A%3AComponent">Component</a></li>
-<li><a href="API-‐-Engine%3A%3ACursor">Cursor</a></li>
-<li><a href="API-‐-Engine%3A%3ADebugging">Debugging</a></li>
-<li><a href="API-‐-Engine%3A%3AFont">Font</a></li>
-<li><a href="API-‐-Engine%3A%3AGameObject">GameObject</a></li>
-<li><a href="API-‐-Engine%3A%3AInput">Input</a></li>
-<li><a href="API-‐-Engine%3A%3AMaterial">Material</a></li>
-<li><a href="API-‐-Engine%3A%3AMesh">Mesh</a></li>
-<li><a href="API-‐-Engine%3A%3AQuaternion">Quaternion</a></li>
-<li><a href="API-‐-Engine%3A%3AScreenshoter">Screenshoter</a></li>
-<li><a href="API-‐-Engine%3A%3AStandardObjects">StandardObjects</a></li>
-<li><a href="API-‐-Engine%3A%3ATexture">Texture</a></li>
-</ul>
+- [Component](Core-‐-Component)
+- [Cursor](Core-‐-Cursor)
+- [Debugging](Core-‐-Debugging)
+- [Font](Core-‐-Font)
+- [GameObject](Core-‐-GameObject)
+- [Input](Core-‐-Input)
+- [Material](Core-‐-Material)
+- [Mesh](Core-‐-Mesh)
+- [Quaternion](Core-‐-Quaternion)
+- [Screenshoter](Core-‐-Screenshoter)
+- [StandardObjects](Core-‐-StandardObjects)
+- [Texture](Core-‐-Texture)
 
 </details>
 
