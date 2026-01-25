@@ -2,6 +2,12 @@
 
 Programmatic screenshot capture at end of frame.
 
+```ruby
+Engine::Screenshoter.screenshot do |png|
+  png.save("screenshot.png")
+end
+```
+
 ---
 
 ## Class Methods
@@ -12,11 +18,4 @@ Captures a screenshot after the current frame renders.
 
 **Parameters:**
 - `block` (Proc) - Receives a `ChunkyPNG::Image` to save or convert to texture.
-
-**Example:**
-```ruby
-Engine::Screenshoter.screenshot do |png|
-  png.save("screenshot.png")
-end
-```
 
