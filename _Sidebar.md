@@ -22,10 +22,6 @@
 **Physics**
 - [Rigidbody](Component-‐-Rigidbody)
 
-**UI**
-- [UI::Flex](Component-‐-UI%3A%3AFlex)
-- [UI::Rect](Component-‐-UI%3A%3ARect)
-
 </details>
 
 <details>
@@ -89,5 +85,13 @@
 <li><a href="Shader-‐-lighting-mixin">lighting mixin</a></li>
 <li><a href="Shader-‐-vertex_lit">vertex_lit</a></li>
 </ul>
+
+</details>
+
+<details>
+<summary><strong>UI</strong></summary>
+
+- [Flex](UI-‐-Flex)
+- [Rect](UI-‐-Rect)
 
 </details>
