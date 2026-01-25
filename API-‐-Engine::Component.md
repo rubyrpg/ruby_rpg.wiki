@@ -9,21 +9,31 @@ Components are destroyed along with their host GameObject.
 **Never use `initialize`** - serialization bypasses it. Use `.create()` and `awake()`:
 
 ```ruby
-class MyComponent < Engine::Component
-  include Serializable
-  serialize :speed, :health  # declare serialized attributes
+class Spinner < Engine::Component
+  serialize :speed  # declare serialized attributes
 
   def awake
-    @internal_cache = []  # initialize internal state here
+    @total_rotation = 0
   end
 
   def update(delta_time)
-    # game logic
+    # Rotate the game object this component is attached to
+    @total_rotation += speed * delta_time
+    game_object.rotation = Quaternion.from_euler(Vector[0, @total_rotation, 0])
+
+    # Move forward when space is held
+    if Input.key?(GLFW::KEY_SPACE)
+      direction = game_object.local_to_world_direction(Vector[0, 0, -1])
+      game_object.pos += direction * delta_time * 5
+    end
   end
 end
 
 # Usage:
-MyComponent.create(speed: 10, health: 100)
+Engine::GameObject.create(
+  name: "Spinning Cube",
+  components: [Spinner.create(speed: 45)]  # 45 degrees per second
+)
 ```
 
 ---
@@ -43,6 +53,8 @@ Components scheduled for deletion at end of frame.
 The `Engine::GameObject` this component is attached to.
 
 ### `set_game_object(game_object)` → void
+
+Called internally when attaching a component to a GameObject. You typically don't need to call this directly.
 
 **Parameters:**
 - `game_object` (GameObject) - The new host object
