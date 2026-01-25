@@ -1,4 +1,4 @@
-# Rigidbody
+# [Engine::Physics::Components::Rigidbody](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/physics/components/rigidbody.rb)
 
 > **Experimental** - The physics system is still in development and may change significantly.
 

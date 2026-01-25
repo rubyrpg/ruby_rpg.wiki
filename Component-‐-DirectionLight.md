@@ -1,4 +1,4 @@
-# DirectionLight
+# [Engine::Components::DirectionLight](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/direction_light.rb)
 
 A light that shines in one direction everywhere in the scene, like the sun.
 

@@ -1,4 +1,4 @@
-# AudioSource
+# [Engine::Components::AudioSource](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/audio_source.rb)
 
 Plays positional audio from a location in the scene.
 

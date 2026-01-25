@@ -1,4 +1,4 @@
-# FontRenderer
+# [Engine::Components::FontRenderer](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/renderers/font_renderer.rb)
 
 Renders text in 3D space.
 

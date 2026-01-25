@@ -1,4 +1,4 @@
-# UI::Rect
+# [Engine::Components::UI::Rect](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/ui/rect.rb)
 
 Base layout component for UI elements. Positions using ratios (0.0-1.0) relative to parent, plus pixel offsets.
 

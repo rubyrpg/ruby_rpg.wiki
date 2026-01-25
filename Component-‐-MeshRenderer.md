@@ -1,4 +1,4 @@
-# MeshRenderer
+# [Engine::Components::MeshRenderer](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/renderers/mesh_renderer.rb)
 
 Renders a 3D mesh with a material.
 

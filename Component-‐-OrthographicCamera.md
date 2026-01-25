@@ -1,4 +1,4 @@
-# OrthographicCamera
+# [Engine::Components::OrthographicCamera](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/orthographic_camera.rb)
 
 Camera with no perspective - objects stay the same size regardless of distance. Useful for 2D games or UI.
 

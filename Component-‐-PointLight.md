@@ -1,4 +1,4 @@
-# PointLight
+# [Engine::Components::PointLight](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/point_light.rb)
 
 A light that shines outward in all directions from a point, like a light bulb.
 

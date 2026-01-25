@@ -1,4 +1,4 @@
-# SpriteRenderer
+# [Engine::Components::SpriteRenderer](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/renderers/sprite_renderer.rb)
 
 Renders a 2D sprite in 3D space using a quad mesh.
 

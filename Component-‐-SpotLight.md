@@ -1,4 +1,4 @@
-# SpotLight
+# [Engine::Components::SpotLight](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/spot_light.rb)
 
 A light that shines in a cone, like a flashlight or stage light.
 

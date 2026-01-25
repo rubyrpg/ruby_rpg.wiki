@@ -1,4 +1,4 @@
-# PerspectiveCamera
+# [Engine::Components::PerspectiveCamera](https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/components/perspective_camera.rb)
 
 The main camera for 3D games. Objects further away appear smaller.
 
