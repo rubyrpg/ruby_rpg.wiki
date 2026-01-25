@@ -1,12 +1,42 @@
-# API
-## `self.instance`
-The camera that is currently used to render the scene.
+# Engine::Camera
 
-## `self.instance=(new_instance)`
-Updates the camera to change which camera is rendering the scene.
+Singleton that holds a reference to the active camera component. The actual camera implementations are components:
 
-`new_instance`: The `Engine::OrthographicCamera` or `Engine::PerspectiveCamera` to be used as the new instance. This mehtod will be called when the camera is created so you don't need to call it yourself unless you want to.
+- `Engine::Components::PerspectiveCamera` - Objects further away appear smaller
+- `Engine::Components::OrthographicCamera` - No perspective distortion
 
+## Usage
 
-***
+```ruby
+Engine::GameObject.create(
+  name: "Camera",
+  pos: Vector[0, 0, 0],
+  components: [
+    Engine::Components::PerspectiveCamera.create(
+      fov: 45.0,
+      aspect: 1920.0 / 1080.0,
+      near: 0.1,
+      far: 1000.0
+    )
+  ]
+)
+```
+
+---
+
+## Class Methods
+
+### `self.instance` → PerspectiveCamera | OrthographicCamera
+
+The camera component currently rendering the scene.
+
+### `self.instance=(value)` → void
+
+Sets which camera renders the scene. Called automatically when a camera component is created.
+
+**Parameters:**
+- `value` (PerspectiveCamera | OrthographicCamera) - The new active camera
+
+---
+
 https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/camera.rb

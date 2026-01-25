@@ -1,45 +1,99 @@
-## What is an `Engine::Component`?
-Components form the behaviour of your game. You attach any number of them onto your `Engine::GameObject` instances and they will tell the object what to do. This class should be used as a base class for your own implementations and is not intended to be used directly. They are destroyed along with their host `Engine::GameObject`.
+# Engine::Component
 
-# API
-## `self.destroyed_components`
-An `Array` of components that have been destroyd and will be erased at the end of the frame.
+Base class for all game behaviour. Attach components to `Engine::GameObject` instances to define what they do. Subclass this for your own implementations.
 
-## `game_object`
+Components are destroyed along with their host GameObject.
+
+## Serialization Pattern
+
+**Never use `initialize`** - serialization bypasses it. Use `.create()` and `awake()`:
+
+```ruby
+class MyComponent < Engine::Component
+  include Serializable
+  serialize :speed, :health  # declare serialized attributes
+
+  def awake
+    @internal_cache = []  # initialize internal state here
+  end
+
+  def update(delta_time)
+    # game logic
+  end
+end
+
+# Usage:
+MyComponent.create(speed: 10, health: 100)
+```
+
+---
+
+## Class Methods
+
+### `self.destroyed_components` → Array
+
+Components scheduled for deletion at end of frame.
+
+---
+
+## Instance Methods - References
+
+### `game_object` → GameObject
+
 The `Engine::GameObject` this component is attached to.
 
-## `renderer?`
-Defaults to `false`. Can be overridden to ensure updates take place during the render loop.
+### `set_game_object(game_object)` → void
 
-## `ui_renderer?`
-Defaults to `false`. Can be overridden to ensure updates take place during the ui render loop.
+**Parameters:**
+- `game_object` (GameObject) - The new host object
 
-## `set_game_object(game_object)`
-Sets the `game_object`.
+---
 
-`game_object`: The new host `Engine::GameObject`.
+## Instance Methods - Rendering Flags
 
-## `destroyed?`
-Checks if this component is destroyed and cannot be used.
+### `renderer?` → Boolean
 
-## `start`
-Empty by default. Override this to add behaviour when the object is added to the `Engine::GameObject`.
+Override to return `true` if this component renders during the main render loop. Default: `false`
 
-## `update(delta_time)`
-Empty by default. Override this to add behaviour that occurs every frame.
+### `ui_renderer?` → Boolean
 
-`delta_time`: The duration in seconds since the last frame. Use this to make animations and motion frame rate independant. 
+Override to return `true` if this component renders during the UI render loop. Default: `false`
 
-## `destroy`
-Empty by default. Override this to add behaviour when the component is destroyed.
+---
 
-## `destroy!`
-Mark the component for destruction at the end of this frame. When destroyed all the methods exept `destroyed?` are replaced with a method that raises an exception. This prevents accessing data or using the component in any way.
+## Instance Methods - Lifecycle Hooks
 
-## `destroyed?`
-Checks if this component has been destroyed.
+### `awake` → void
 
+Called after creation. **Use this instead of `initialize`** for internal state setup.
 
-***
+### `start` → void
+
+Called when attached to a GameObject. Runs after `awake`.
+
+### `update(delta_time)` → void
+
+Called every frame.
+
+**Parameters:**
+- `delta_time` (Float) - Seconds since last frame. Use for frame-rate independent motion.
+
+### `destroy` → void
+
+Called when the component is being destroyed. Override for cleanup.
+
+---
+
+## Instance Methods - Destruction
+
+### `destroy!` → void
+
+Marks for destruction at end of frame. After destruction, all methods except `destroyed?` raise exceptions.
+
+### `destroyed?` → Boolean
+
+Returns `true` if component has been destroyed.
+
+---
 
 https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/component.rb

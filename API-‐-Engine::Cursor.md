@@ -1,31 +1,43 @@
-## What is the `Engine::Cursor`?
-This is used to modify cursor behaviour. Depending on your game you may wish to hide the cursor and lock it to the middle of the screen for example in an FPS game or if you just want to get it out the way. You may need to get it back sometimes for interacting with menus or other things. This is where the methods to do that are.
+# Engine::Cursor
 
-# API
-### `self.supported_modes`
-A `Hash` of the different modes you can use and their `GLFW` consts that back them.
+Controls cursor visibility and behaviour. Hide for custom pointers, disable for FPS camera controls.
 
-### `self.enable`
-Enables the cursor. This mode sets the cursor to behave how you're used to. It can move freely and is visible.
+---
 
-### `self.hide`
-Makes the cursor invisible. It can still move around, you may wish to render your own pointer.
+## Class Methods
 
-### `self.disable`
-Disables and locks the cursor to the middle of the screen. You can still use the input system to get cursor deltas for things like camera controls. This is best for first person games. 
+### `self.supported_modes` → Hash
 
-### `self.set_input_mode(mode)`
-Sets the input mode. All the other mode functions call this directly.
+Available modes and their GLFW constants.
 
-`mode`: A symbol. Either `:enable`, `:disable` or `:hide`.
+### `self.enable` → void
 
-### `self.get_input_mode`
-The current input mode. This is a hash of either `:enable`, `:disable` or `:hide`.
+Normal cursor behaviour - visible and free to move.
 
-### `self.restore_input_mode(original)`
+### `self.hide` → void
+
+Invisible cursor that still moves freely. Useful for custom rendered pointers.
+
+### `self.disable` → void
+
+Locks cursor to screen center and hides it. Use `Engine::Input.mouse_delta` for camera controls. Best for first-person games.
+
+### `self.set_input_mode(mode)` → void
+
+**Parameters:**
+- `mode` (Symbol) - `:enable`, `:disable`, or `:hide`
+
+### `self.get_input_mode` → Symbol
+
+Current mode: `:enable`, `:disable`, or `:hide`.
+
+### `self.restore_input_mode(mode)` → void
+
 Alias for `set_input_mode`.
 
+**Parameters:**
+- `mode` (Symbol) - Mode to restore
 
-***
+---
 
 https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/cursor.rb

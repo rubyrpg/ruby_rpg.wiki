@@ -1,40 +1,77 @@
-## What is an `Engine::Shader`?
-This class is used to manage shaders. Shaders are pieces of code written GLSL (OpenGL Shader Language) that runs on the GPU to decide how a piece of geometry should be drawn. This class loads the shaders from disk, compiles them, uploads the compiled program to the GPU and manages its lifecycle and uniform parameter usage. 
+# Engine::Shader
 
-Shaders come in twwo halves, the vertex shader and the fragment shader. The vertex shader runs first, followed by the fragment shader, using data from the vertex shader to inform the fragment shader. You can think of shader code as the internal block of a for loop. In the vertex shader, the code will be run over every vertex of the geometry with the goal of setting the position of the vertex and passing any additional information to the fragment shader. The fragment shader runs for every pixel within the triangles bounded by the vertices. As there are more pixels (or fragments) than vertices in most cases, the data passed from vertex to fragment shader are interpolated and you will be given an intermediate value to work with in the fragment shader. 
+Manages GLSL shader programs that run on the GPU. Handles loading, compilation, uploading, and uniform management.
 
-Shaders also take different kinds of parameters. They have location parameters which are drawn straight from large buffers of data such as meshes or instance buffers and tend to remain static for a given vertex. They also have uniform parameters which can be changed on a per frame basis and are useful for animating the shader over time. Different systems limit the number of available uniforms you can use differently.
+Shaders have two parts:
+- **Vertex shader** - Runs per vertex, sets position, passes data to fragment shader
+- **Fragment shader** - Runs per pixel, outputs final colour
 
-The `Engine::Shader` abstraction is used in conjunction with the rest of the rendering system to deal with a lot of these intricacies such as compilation and shader managment and caching. You'll need an `Engine::Shader` whenever you use an `Engine::Material`.
+Use `Engine::Shader` with `Engine::Material` for rendering.
 
-## API
-### `self.default`
-This gives you an `Engine::Shader` using the default shader with the standard lighting model. This shader is built to work with the provided lighting components. This shader also supports normal maps to add fine detail to the surface of the object.
+---
 
-### `self.vertex_lit`
-This gives you an `Engine::Shader` using the vertex lit shader. This takes colour information from the mesh itself rather than using textures for UV coordinates.
+## Class Methods - Built-in Shaders
 
-### `self.skybox`
-This gives you an `Engine::Shader` using the standard skybox. This shader contains a gradient near the ground for use on a plane at the back of the camera.
+### `self.default` → Shader
 
-### `self.sprite`
-This gives you an `Engine::Shader` using the sprite shader. Sprites are flat textures that can be animated using a spritesheet animation when providing the correct uniforms over time.
+Standard lighting model with normal map support. Works with lighting components.
 
-### `self.text`
-This gives you an `Engine::Shader` using the text shader. It is for rendering text that hovers in 3D space using the relevant renderer. 
+### `self.vertex_lit` → Shader
 
-### `self.ui_sprite`
-This gives you an `Engine::Shader` using the UI sprite shader. This is allows you to render 2D textures directly onto the UI so they won't be clipped through by other geometry.
+Uses vertex colours from mesh instead of textures.
 
-### `self.ui_text`
-This gives you an `Engine::Shader` using the UI text shader. This is allows you to render text directly onto the UI.
+### `self.skybox_cubemap` → Shader
 
-### Constructor
-`vertex_shader`: The path to the vertex shader.
+Cubemap skybox shader.
 
-`fragment_shader`: The path to the fragment shader.
+### `self.sprite` → Shader
 
+Flat textures with spritesheet animation support.
 
-***
+### `self.text` → Shader
+
+Text rendering in 3D space.
+
+### `self.ui_sprite` → Shader
+
+2D textures on UI layer (not clipped by geometry).
+
+### `self.ui_text` → Shader
+
+Text on UI layer.
+
+### `self.instanced_sprite` → Shader
+
+Efficient instanced sprite rendering.
+
+### `self.fullscreen` → Shader
+
+Fullscreen post-processing effects.
+
+### `self.colour` → Shader
+
+Solid colour rendering.
+
+### `self.shadow` → Shader
+
+Directional light shadow mapping.
+
+### `self.point_shadow` → Shader
+
+Point light shadow mapping.
+
+---
+
+## Constructor
+
+### `Shader.new(vertex_path, fragment_path)` → Shader
+
+Creates a custom shader from GLSL files.
+
+**Parameters:**
+- `vertex_path` (String) - Path to vertex shader file
+- `fragment_path` (String) - Path to fragment shader file
+
+---
 
 https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/shader.rb

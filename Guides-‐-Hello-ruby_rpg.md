@@ -40,16 +40,18 @@ Game objects also have `components`, these are scripts that inherit from `Engine
 
 With that theory out of the way let's start by adding a camera to the scene. In our first frame block add:
 ```
-Engine::GameObject.new(
-  "Camera",
+Engine::GameObject.create(
+  name: "Camera",
   pos: Vector[0, 0, 0],
   rotation: Vector[0, 0, 0],
   components: [
-    Engine::Components::PerspectiveCamera.new(fov: 45.0, aspect: 1920.0 / 1080.0, near: 0.1, far: 1000.0)
+    Engine::Components::PerspectiveCamera.create(fov: 45.0, aspect: 1920.0 / 1080.0, near: 0.1, far: 1000.0)
   ])
 ```
 
-This snippet creates a brand new game object named "Camera", places it at the center of our game universe `(0, 0, 0)` and uses the default rotation of `(0, 0, 0)`. The `components` array contains only one component, the `Engine::Components::PerspectiveCamera`. 
+This snippet creates a brand new game object named "Camera", places it at the center of our game universe `(0, 0, 0)` and uses the default rotation of `(0, 0, 0)`. The `components` array contains only one component, the `Engine::Components::PerspectiveCamera`.
+
+Note: We use `.create()` instead of `.new()` because ruby_rpg uses a serialization system that requires factory methods. 
 
 A camera allows us to observe the scene from a specific location. `ruby_rpg` provides both a perspective and orthographic camera, in this case we pick the perspective camera as objects rendered further away from this kind of camera appear smaller on the screen. 
 
@@ -57,11 +59,11 @@ A camera allows us to observe the scene from a specific location. `ruby_rpg` pro
 
 Next up we'll need to add some light to the scene. Not all renderers need light as their particular rendering code doesn't take lighting information into account, for example UI won't care about the lighting level. For this scene however we'll use the standard shader which does care. Add a light:
 ```
-Engine::GameObject.new(
-  "Direction Light",
+Engine::GameObject.create(
+  name: "Direction Light",
   rotation: Vector[-60, 180, 30],
   components: [
-    Engine::Components::DirectionLight.new(
+    Engine::Components::DirectionLight.create(
       colour: Vector[1.4, 1.4, 1.2],
     )
   ])
@@ -105,14 +107,16 @@ You'll notice we reference 2 textures that have not yet been added to the projec
 
 Now we've got everything ready we're finally ready to create a game object that we can actually see. Add this code:
 ```
-Engine::GameObject.new(
-  "Sphere",
+Engine::GameObject.create(
+  name: "Sphere",
   pos: Vector[0, 0, -20],
   rotation: Vector[0, 0, 0],
   scale: Vector[1, 1, 1],
   components: [
-    Engine::Components::MeshRenderer.new(
-      Engine::Mesh.for("assets/sphere"), material),
+    Engine::Components::MeshRenderer.create(
+      mesh: Engine::Mesh.for("assets/sphere"),
+      material: material
+    ),
   ]
 )
 ```

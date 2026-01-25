@@ -1,12 +1,20 @@
-## What is an `Engine::Mesh`?
-An `Engine::Mesh` contains the geometry used by the rendering system to know the shape of what to draw. They consist of vertices of different pieces of data such as position, texture coordinates, normals, tangents and colours. The `Engine::Mesh` also knows how to arrange these vertices into triangles. All of this information is neatly pre-generated at import time and loaded from disk at runtime to avoid certain heavy operations. The mesh data is formatted in the correct way for the rendering system to directly upload it to the GPU for rendering.
+# Engine::Mesh
 
-## API
-### `self.for(path)`
-This method replaces the constructor as it is heavily cached. This loads the given mesh from the imported data.
+Contains geometry data for rendering: vertices, texture coordinates, normals, tangents, and colours. Also stores triangle indices. Data is pre-generated at import time and formatted for direct GPU upload.
 
-`path`: The path relative to the root of the game. This will be modified to work out where the imported data is.
+---
 
-***
+## Class Methods
+
+### `self.for(path)` → Mesh
+
+Loads a mesh from imported data. Results are cached.
+
+**Parameters:**
+- `path` (String) - Path relative to game root (e.g. `"assets/sphere"`). Automatically finds imported data.
+
+**Returns:** `Engine::Mesh`
+
+---
 
 https://github.com/rubyrpg/ruby_rpg/blob/master/lib/engine/mesh.rb
