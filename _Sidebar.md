@@ -23,9 +23,11 @@
 </details>
 
 <details>
-<summary><strong>Physics</strong></summary>
+<summary><strong>Cameras</strong></summary>
 
-- [Rigidbody](Physics-‐-Rigidbody)
+- [Camera](Camera-‐-Camera)
+- [OrthographicCamera](Camera-‐-OrthographicCamera)
+- [PerspectiveCamera](Camera-‐-PerspectiveCamera)
 
 </details>
 
@@ -48,15 +50,6 @@
 </details>
 
 <details>
-<summary><strong>Cameras</strong></summary>
-
-- [Camera](Camera-‐-Camera)
-- [OrthographicCamera](Camera-‐-OrthographicCamera)
-- [PerspectiveCamera](Camera-‐-PerspectiveCamera)
-
-</details>
-
-<details>
 <summary><strong>Lights</strong></summary>
 
 - [DirectionLight](Light-‐-DirectionLight)
@@ -66,11 +59,9 @@
 </details>
 
 <details>
-<summary><strong>Renderers</strong></summary>
+<summary><strong>Physics</strong></summary>
 
-- [FontRenderer](Renderer-‐-FontRenderer)
-- [MeshRenderer](Renderer-‐-MeshRenderer)
-- [SpriteRenderer](Renderer-‐-SpriteRenderer)
+- [Rigidbody](Physics-‐-Rigidbody)
 
 </details>
 
@@ -87,16 +78,23 @@
 </details>
 
 <details>
+<summary><strong>Renderers</strong></summary>
+
+- [FontRenderer](Renderer-‐-FontRenderer)
+- [MeshRenderer](Renderer-‐-MeshRenderer)
+- [SpriteRenderer](Renderer-‐-SpriteRenderer)
+
+</details>
+
+<details>
 <summary><strong>Shaders</strong></summary>
 
-<ul>
-<li><a href="Shader-‐-Shader">Shader</a></li>
-<li><a href="Shader-‐-ComputeShader">ComputeShader</a></li>
-<li><a href="Shader-‐-default">default</a></li>
-<li><a href="Shader-‐-instanced_sprite">instanced_sprite</a></li>
-<li><a href="Shader-‐-lighting-mixin">lighting mixin</a></li>
-<li><a href="Shader-‐-vertex_lit">vertex_lit</a></li>
-</ul>
+- [Shader](Shader-‐-Shader)
+- [ComputeShader](Shader-‐-ComputeShader)
+- [default](Shader-‐-default)
+- [instanced_sprite](Shader-‐-instanced_sprite)
+- [lighting mixin](Shader-‐-lighting-mixin)
+- [vertex_lit](Shader-‐-vertex_lit)
 
 </details>
 
