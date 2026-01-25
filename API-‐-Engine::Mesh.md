@@ -2,13 +2,37 @@
 
 Contains geometry data for rendering: vertices, texture coordinates, normals, tangents, and colours. Also stores triangle indices. Data is pre-generated at import time and formatted for direct GPU upload.
 
-```ruby
-# Load a mesh from your game's assets
-mesh = Engine::Mesh.for("assets/models/spaceship")
+## Importing Meshes
 
-# Access built-in engine meshes
-quad = Engine::Mesh.quad
-```
+1. Place a `.obj` file in your assets folder:
+   ```
+   assets/
+     models/
+       spaceship.obj
+   ```
+
+2. Run the importer:
+   ```bash
+   bundle exec import assets
+   ```
+
+3. The importer generates vertex and index data files:
+   ```
+   assets/
+     _imported/
+       models/
+         spaceship.vertex_data   # Vertices, normals, UVs, tangents
+         spaceship.index_data    # Triangle indices
+   ```
+
+4. Load the mesh using the original path (without extension):
+   ```ruby
+   # Load a mesh from your game's assets
+   mesh = Engine::Mesh.for("assets/models/spaceship")
+
+   # Access built-in engine meshes
+   quad = Engine::Mesh.quad
+   ```
 
 ---
 
