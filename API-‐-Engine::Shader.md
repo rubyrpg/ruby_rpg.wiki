@@ -8,6 +8,26 @@ Shaders have two parts:
 
 Use `Engine::Shader` with `Engine::Material` for rendering.
 
+```ruby
+# Use a built-in shader
+material = Engine::Material.create(shader: Engine::Shader.default)
+
+# Use a custom shader
+custom = Engine::Shader.from_file("shaders/custom_vertex.glsl", "shaders/custom_frag.glsl")
+material = Engine::Material.create(shader: custom)
+```
+
+---
+
+## Serialization
+
+Shader is serializable. Use `.from_file()` for custom shaders or the built-in static methods.
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `vertex_path` | String | Path to vertex shader file |
+| `fragment_path` | String | Path to fragment shader file |
+
 ---
 
 ## Class Methods - Built-in Shaders
@@ -62,13 +82,12 @@ Point light shadow mapping.
 
 ---
 
-## Constructor
+## Class Methods - Custom Shaders
 
-### `Shader.new(vertex_path, fragment_path)` → Shader
+### `Shader.from_file(vertex_path, fragment_path)` → Shader
 
-Creates a custom shader from GLSL files.
+Creates a custom shader from GLSL files. Results are cached.
 
 **Parameters:**
 - `vertex_path` (String) - Path to vertex shader file
 - `fragment_path` (String) - Path to fragment shader file
-

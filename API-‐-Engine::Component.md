@@ -4,10 +4,6 @@ Base class for all game behaviour. Attach components to `Engine::GameObject` ins
 
 Components are destroyed along with their host GameObject.
 
-## Serialization Pattern
-
-**Never use `initialize`** - serialization bypasses it. Use `.create()` and `awake()`:
-
 ```ruby
 class Spinner < Engine::Component
   serialize :speed  # declare serialized attributes
@@ -34,6 +30,18 @@ Engine::GameObject.create(
   name: "Spinning Cube",
   components: [Spinner.create(speed: 45)]  # 45 degrees per second
 )
+```
+
+---
+
+## Serialization
+
+Component is serializable. **Never use `initialize`** - serialization bypasses it. Use `.create()` and `awake()`.
+
+Subclasses declare their own serialized attributes using `serialize`:
+
+```ruby
+serialize :speed, :health, :damage  # these become .create() parameters
 ```
 
 ---
@@ -105,4 +113,3 @@ Marks for destruction at end of frame. After destruction, all methods except `de
 ### `destroyed?` → Boolean
 
 Returns `true` if component has been destroyed.
-

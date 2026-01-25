@@ -6,10 +6,6 @@ They have `pos`, `rotation` and `scale` to locate them in the scene. They form a
 
 Game objects have `components` - classes that inherit from `Engine::Component` that define behaviour. This is where most of your game code lives.
 
-## Serialization
-
-Uses the `Serializable` pattern. Use `.create()` instead of `.new()`:
-
 ```ruby
 Engine::GameObject.create(
   name: "My Object",
@@ -20,6 +16,21 @@ Engine::GameObject.create(
   ]
 )
 ```
+
+---
+
+## Serialization
+
+Uses the `Serializable` pattern. Use `.create()` instead of `.new()`.
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `name` | String | Object name for identification |
+| `pos` | Vector | Position relative to parent |
+| `rotation` | Quaternion | Orientation relative to parent |
+| `scale` | Vector | Scale relative to parent |
+| `components` | Array | Attached Component instances |
+| `parent` | GameObject | Parent object (or nil) |
 
 ---
 

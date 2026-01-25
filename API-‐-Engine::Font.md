@@ -32,6 +32,16 @@ Used for text rendering via `Engine::Components::UI::FontRenderer` (UI text) or 
 
 ---
 
+## Serialization
+
+Font is serializable. Use `.create()` instead of `.new()`.
+
+| Attribute | Type | Description |
+|-----------|------|-------------|
+| `font_file_path` | String | Path to the `.ttf` file (used to locate imported atlas and metrics) |
+
+---
+
 ## Constants
 
 ### `TEXTURE_SIZE`
