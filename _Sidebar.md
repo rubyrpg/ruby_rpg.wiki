@@ -5,6 +5,15 @@
 [Serialization](Serialization)
 
 <details>
+<summary><strong>Rendering</strong></summary>
+
+<ul>
+<li><a href="Rendering-‐-Pipeline-Overview">Pipeline Overview</a></li>
+</ul>
+
+</details>
+
+<details>
 <summary><strong>Guides</strong></summary>
 
 <ul>
