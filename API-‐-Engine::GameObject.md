@@ -154,6 +154,24 @@ Converts local direction to world direction (ignores position).
 
 All attached `Engine::Component` instances.
 
+### `component(klass)` → Component | nil
+
+Returns the first component of the given type, or `nil` if none found.
+
+```ruby
+audio = game_object.component(Engine::Components::AudioSource)
+audio.play
+```
+
+### `components_of_type(klass)` → Array
+
+Returns all components matching the given type.
+
+```ruby
+lights = game_object.components_of_type(Engine::Components::PointLight)
+lights.each { |light| light.intensity = 0.5 }
+```
+
 ---
 
 ## Instance Methods - Lifecycle

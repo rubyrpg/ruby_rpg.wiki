@@ -14,6 +14,24 @@
 </details>
 
 <details>
+<summary><strong>Components</strong></summary>
+
+<ul>
+<li><a href="Component-‐-PerspectiveCamera">PerspectiveCamera</a></li>
+<li><a href="Component-‐-OrthographicCamera">OrthographicCamera</a></li>
+<li><a href="Component-‐-DirectionLight">DirectionLight</a></li>
+<li><a href="Component-‐-PointLight">PointLight</a></li>
+<li><a href="Component-‐-SpotLight">SpotLight</a></li>
+<li><a href="Component-‐-MeshRenderer">MeshRenderer</a></li>
+<li><a href="Component-‐-SpriteRenderer">SpriteRenderer</a></li>
+<li><a href="Component-‐-FontRenderer">FontRenderer</a></li>
+<li><a href="Component-‐-AudioSource">AudioSource</a></li>
+<li><a href="Component-‐-Rigidbody">Rigidbody</a></li>
+</ul>
+
+</details>
+
+<details>
 <summary><strong>API</strong></summary>
 
 <ul>
