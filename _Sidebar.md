@@ -19,6 +19,7 @@
 <li><a href="API-‐-Engine%3A%3AQuaternion">Quaternion</a></li>
 <li><a href="API-‐-Engine%3A%3AScreenshoter">Screenshoter</a></li>
 <li><a href="API-‐-Engine%3A%3AShader">Shader</a></li>
+<li><a href="API-‐-Engine%3A%3AStandardObjects">StandardObjects</a></li>
 </ul>
 
 </details>
