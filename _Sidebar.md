@@ -29,7 +29,6 @@
 
 <ul>
 <li><a href="API-‐-Engine%3A%3AComponent">Component</a></li>
-<li><a href="API-‐-Engine%3A%3AComputeShader">ComputeShader</a></li>
 <li><a href="API-‐-Engine%3A%3ACursor">Cursor</a></li>
 <li><a href="API-‐-Engine%3A%3ADebugging">Debugging</a></li>
 <li><a href="API-‐-Engine%3A%3AFont">Font</a></li>
@@ -39,7 +38,6 @@
 <li><a href="API-‐-Engine%3A%3AMesh">Mesh</a></li>
 <li><a href="API-‐-Engine%3A%3AQuaternion">Quaternion</a></li>
 <li><a href="API-‐-Engine%3A%3AScreenshoter">Screenshoter</a></li>
-<li><a href="API-‐-Engine%3A%3AShader">Shader</a></li>
 <li><a href="API-‐-Engine%3A%3AStandardObjects">StandardObjects</a></li>
 <li><a href="API-‐-Engine%3A%3ATexture">Texture</a></li>
 </ul>
@@ -80,6 +78,8 @@
 <summary><strong>Shaders</strong></summary>
 
 <ul>
+<li><a href="Shader-‐-Shader">Shader</a></li>
+<li><a href="Shader-‐-ComputeShader">ComputeShader</a></li>
 <li><a href="Shader-‐-default">default</a></li>
 <li><a href="Shader-‐-instanced_sprite">instanced_sprite</a></li>
 <li><a href="Shader-‐-lighting-mixin">lighting mixin</a></li>
