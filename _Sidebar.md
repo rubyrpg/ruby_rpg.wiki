@@ -25,6 +25,18 @@
 </details>
 
 <details>
+<summary><strong>Shaders</strong></summary>
+
+<ul>
+<li><a href="Shader-‐-default">default</a></li>
+<li><a href="Shader-‐-vertex_lit">vertex_lit</a></li>
+<li><a href="Shader-‐-instanced_sprite">instanced_sprite</a></li>
+<li><a href="Shader-‐-lighting-mixin">lighting mixin</a></li>
+</ul>
+
+</details>
+
+<details>
 <summary><strong>Guides</strong></summary>
 
 <ul>
