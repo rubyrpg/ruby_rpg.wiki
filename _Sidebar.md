@@ -19,11 +19,6 @@
 **Audio**
 - [AudioSource](Component-‐-AudioSource)
 
-**Lighting**
-- [DirectionLight](Component-‐-DirectionLight)
-- [PointLight](Component-‐-PointLight)
-- [SpotLight](Component-‐-SpotLight)
-
 **Physics**
 - [Rigidbody](Component-‐-Rigidbody)
 
@@ -78,11 +73,16 @@
 <details>
 <summary><strong>Rendering</strong></summary>
 
-<ul>
-<li><a href="Rendering-‐-Pipeline-Overview">Pipeline Overview</a></li>
-<li><a href="Rendering-‐-OrthographicCamera">OrthographicCamera</a></li>
-<li><a href="Rendering-‐-PerspectiveCamera">PerspectiveCamera</a></li>
-</ul>
+- [Pipeline Overview](Rendering-‐-Pipeline-Overview)
+
+**Cameras**
+- [OrthographicCamera](Rendering-‐-OrthographicCamera)
+- [PerspectiveCamera](Rendering-‐-PerspectiveCamera)
+
+**Lights**
+- [DirectionLight](Rendering-‐-DirectionLight)
+- [PointLight](Rendering-‐-PointLight)
+- [SpotLight](Rendering-‐-SpotLight)
 
 </details>
 
