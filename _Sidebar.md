@@ -22,11 +22,6 @@
 **Physics**
 - [Rigidbody](Component-‐-Rigidbody)
 
-**Rendering**
-- [FontRenderer](Component-‐-FontRenderer)
-- [MeshRenderer](Component-‐-MeshRenderer)
-- [SpriteRenderer](Component-‐-SpriteRenderer)
-
 **UI**
 - [UI::Flex](Component-‐-UI%3A%3AFlex)
 - [UI::Rect](Component-‐-UI%3A%3ARect)
@@ -37,7 +32,6 @@
 <summary><strong>API</strong></summary>
 
 <ul>
-<li><a href="API-‐-Engine%3A%3ACamera">Camera</a></li>
 <li><a href="API-‐-Engine%3A%3AComponent">Component</a></li>
 <li><a href="API-‐-Engine%3A%3AComputeShader">ComputeShader</a></li>
 <li><a href="API-‐-Engine%3A%3ACursor">Cursor</a></li>
@@ -57,25 +51,12 @@
 </details>
 
 <details>
-<summary><strong>Post Processing</strong></summary>
-
-<ul>
-<li><a href="PostProcessing-‐-PostProcessingEffect">PostProcessingEffect</a></li>
-<li><a href="PostProcessing-‐-BloomEffect">BloomEffect</a></li>
-<li><a href="PostProcessing-‐-DepthOfFieldEffect">DepthOfFieldEffect</a></li>
-<li><a href="PostProcessing-‐-SSAOEffect">SSAOEffect</a></li>
-<li><a href="PostProcessing-‐-SSREffect">SSREffect</a></li>
-<li><a href="PostProcessing-‐-TintEffect">TintEffect</a></li>
-</ul>
-
-</details>
-
-<details>
 <summary><strong>Rendering</strong></summary>
 
 - [Pipeline Overview](Rendering-‐-Pipeline-Overview)
 
 **Cameras**
+- [Camera](Rendering-‐-Camera)
 - [OrthographicCamera](Rendering-‐-OrthographicCamera)
 - [PerspectiveCamera](Rendering-‐-PerspectiveCamera)
 
@@ -83,6 +64,19 @@
 - [DirectionLight](Rendering-‐-DirectionLight)
 - [PointLight](Rendering-‐-PointLight)
 - [SpotLight](Rendering-‐-SpotLight)
+
+**Renderers**
+- [FontRenderer](Rendering-‐-FontRenderer)
+- [MeshRenderer](Rendering-‐-MeshRenderer)
+- [SpriteRenderer](Rendering-‐-SpriteRenderer)
+
+**Post Processing**
+- [PostProcessingEffect](PostProcessing-‐-PostProcessingEffect)
+- [BloomEffect](PostProcessing-‐-BloomEffect)
+- [DepthOfFieldEffect](PostProcessing-‐-DepthOfFieldEffect)
+- [SSAOEffect](PostProcessing-‐-SSAOEffect)
+- [SSREffect](PostProcessing-‐-SSREffect)
+- [TintEffect](PostProcessing-‐-TintEffect)
 
 </details>
 
