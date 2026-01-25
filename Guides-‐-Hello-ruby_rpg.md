@@ -71,3 +71,5 @@ Engine::StandardObjects::Sphere.create(pos: Vector[0, 0, -10])
 This creates a sphere 10 units in front of the camera (negative Z is forward).
 
 Run the game again and you should see a white sphere! 🎉
+
+![hello_ruby_rpg screenshot](hello_ruby_rpg_screenshot.png)
