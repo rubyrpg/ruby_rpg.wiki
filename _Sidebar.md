@@ -4,6 +4,8 @@
 
 [Serialization](Serialization)
 
+[Rendering Pipeline](Rendering-‐-Pipeline-Overview)
+
 <details>
 <summary><strong>Guides</strong></summary>
 
@@ -45,26 +47,35 @@
 </details>
 
 <details>
-<summary><strong>Rendering</strong></summary>
+<summary><strong>Cameras</strong></summary>
 
-- [Pipeline Overview](Rendering-‐-Pipeline-Overview)
+- [Camera](Camera-‐-Camera)
+- [OrthographicCamera](Camera-‐-OrthographicCamera)
+- [PerspectiveCamera](Camera-‐-PerspectiveCamera)
 
-**Cameras**
-- [Camera](Rendering-‐-Camera)
-- [OrthographicCamera](Rendering-‐-OrthographicCamera)
-- [PerspectiveCamera](Rendering-‐-PerspectiveCamera)
+</details>
 
-**Lights**
-- [DirectionLight](Rendering-‐-DirectionLight)
-- [PointLight](Rendering-‐-PointLight)
-- [SpotLight](Rendering-‐-SpotLight)
+<details>
+<summary><strong>Lights</strong></summary>
 
-**Renderers**
-- [FontRenderer](Rendering-‐-FontRenderer)
-- [MeshRenderer](Rendering-‐-MeshRenderer)
-- [SpriteRenderer](Rendering-‐-SpriteRenderer)
+- [DirectionLight](Light-‐-DirectionLight)
+- [PointLight](Light-‐-PointLight)
+- [SpotLight](Light-‐-SpotLight)
 
-**Post Processing**
+</details>
+
+<details>
+<summary><strong>Renderers</strong></summary>
+
+- [FontRenderer](Renderer-‐-FontRenderer)
+- [MeshRenderer](Renderer-‐-MeshRenderer)
+- [SpriteRenderer](Renderer-‐-SpriteRenderer)
+
+</details>
+
+<details>
+<summary><strong>Post Processing</strong></summary>
+
 - [PostProcessingEffect](PostProcessing-‐-PostProcessingEffect)
 - [BloomEffect](PostProcessing-‐-BloomEffect)
 - [DepthOfFieldEffect](PostProcessing-‐-DepthOfFieldEffect)
