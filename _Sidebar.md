@@ -11,6 +11,7 @@
 
 <ul>
 <li><a href="Guides-‐-Hello-ruby_rpg">Hello ruby_rpg</a></li>
+<li><a href="Guides-‐-Your-First-Component">Your First Component</a></li>
 </ul>
 
 </details>
