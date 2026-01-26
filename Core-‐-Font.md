@@ -27,18 +27,19 @@ Used for text rendering via `Engine::Components::UI::FontRenderer` (UI text) or 
 
 4. Load the font using the original `.ttf` path (the engine finds the imported files automatically):
    ```ruby
-   font = Engine::Font.create(font_file_path: "assets/fonts/my_font.ttf")
+   font = Engine::Font.for("assets/fonts/my_font.ttf")
    ```
 
 ---
 
 ## Serialization
 
-Font is serializable. Use `.create()` instead of `.new()`.
+Font is serializable. Use `.for()` to load fonts (results are cached).
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
-| `font_file_path` | String | Path to the `.ttf` file (used to locate imported atlas and metrics) |
+| `font_file` | String | Path to the `.ttf` file (used to locate imported atlas and metrics) |
+| `source` | Symbol | `:game` (default) for your assets, `:engine` for built-in fonts |
 
 ---
 
@@ -60,12 +61,13 @@ Pixels per character cell in the atlas.
 
 ## Class Methods
 
-### `Font.create(font_file_path:)` → Font
+### `Font.for(path, source: :game)` → Font
 
-Factory method. **Do not use `.new()` directly** - Font uses the Serializable pattern.
+Loads a font from imported data. Results are cached.
 
 **Parameters:**
-- `font_file_path` (String) - Path to font file relative to game root. Used to locate imported atlas and metrics.
+- `path` (String) - Path to font file relative to game root. Used to locate imported atlas and metrics.
+- `source` (Symbol) - `:game` (default) for your assets, `:engine` for built-in engine fonts.
 
 ---
 

@@ -9,14 +9,15 @@ material.set_texture("image", texture)
 
 ## Methods
 
-### `Texture.for(path, flip: false)` → Texture
+### `Texture.for(path, flip: false, source: :game)` → Texture
 
 Loads a texture from a file path. Textures are cached - calling with the same path returns the same texture.
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
-| `path` | String | - | Path to image file (relative to game directory) |
+| `path` | String | - | Path to image file (relative to game/engine directory) |
 | `flip` | Boolean | `false` | Flip the image horizontally |
+| `source` | Symbol | `:game` | `:game` for your assets, `:engine` for built-in engine textures |
 
 ## Supported Formats
 
@@ -36,5 +37,6 @@ flipped = Engine::Texture.for("assets/player.png", flip: true)
 ## Notes
 
 - Textures are automatically cached - loading the same path twice returns the same texture
-- Paths are relative to your game directory
+- Paths are relative to your game directory (or engine directory if `source: :engine`)
 - The `flip` parameter creates a separate cached entry
+- Use `source: :engine` to load textures bundled with the engine

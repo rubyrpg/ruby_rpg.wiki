@@ -27,10 +27,13 @@ Contains geometry data for rendering: vertices, texture coordinates, normals, ta
 
 4. Load the mesh using the original path (without extension):
    ```ruby
-   # Load a mesh from your game's assets
+   # Load a mesh from your game's assets (source: :game is default)
    mesh = Engine::Mesh.for("assets/models/spaceship")
 
-   # Access built-in engine meshes
+   # Load a built-in engine mesh
+   cube = Engine::Mesh.for("cube", source: :engine)
+
+   # Access built-in engine meshes via convenience methods
    quad = Engine::Mesh.quad
    ```
 
@@ -49,12 +52,13 @@ Mesh is serializable. Use `.for()` to load meshes (results are cached).
 
 ## Class Methods
 
-### `self.for(path)` → Mesh
+### `self.for(path, source: :game)` → Mesh
 
 Loads a mesh from imported data. Results are cached.
 
 **Parameters:**
-- `path` (String) - Path relative to game root (e.g. `"assets/sphere"`). Automatically finds imported data.
+- `path` (String) - Path relative to game/engine root (e.g. `"assets/sphere"`). Automatically finds imported data.
+- `source` (Symbol) - `:game` (default) for your assets, `:engine` for built-in engine meshes.
 
 ### `self.quad` → Mesh
 

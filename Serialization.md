@@ -166,11 +166,12 @@ end
 
 ## Already Serializable
 
-These engine classes already include Serializable - just use `.create()`:
+These engine classes already include Serializable:
 
-- `Engine::GameObject`
-- `Engine::Component` (and all subclasses)
-- `Engine::Material`
-- `Engine::Shader`
-- `Engine::Font`
-- `Engine::Mesh`
+- `Engine::GameObject` - use `.create()`
+- `Engine::Component` (and all subclasses) - use `.create()`
+- `Engine::Material` - use `.create()`
+- `Engine::Shader` - use `.for()` (cached)
+- `Engine::Font` - use `.for()` (cached)
+- `Engine::Mesh` - use `.for()` (cached)
+- `Engine::Texture` - use `.for()` (cached)

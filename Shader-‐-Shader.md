@@ -61,8 +61,8 @@ A [Material](Core-‐-Material) is essentially a shader + a collection of unifor
 # Use a built-in shader
 material = Engine::Material.create(shader: Engine::Shader.default)
 
-# Use a custom shader
-custom = Engine::Shader.from_file("shaders/custom_vertex.glsl", "shaders/custom_frag.glsl")
+# Use a custom shader (source: :game is default)
+custom = Engine::Shader.for("custom_vertex.glsl", "custom_frag.glsl")
 material = Engine::Material.create(shader: custom)
 ```
 
@@ -128,12 +128,13 @@ This prevents errors when textures are optional. Without a fallback, missing tex
 
 ## Serialization
 
-Shader is serializable. Use `.from_file()` for custom shaders or the built-in static methods.
+Shader is serializable. Use `.for()` to load custom shaders (results are cached).
 
 | Attribute | Type | Description |
 |-----------|------|-------------|
-| `vertex_path` | String | Path to vertex shader file |
-| `fragment_path` | String | Path to fragment shader file |
+| `vertex_path` | String | Path to vertex shader file (just the filename, not full path) |
+| `fragment_path` | String | Path to fragment shader file (just the filename, not full path) |
+| `source` | Symbol | `:game` (default) for your shaders, `:engine` for built-in engine shaders |
 
 ---
 
@@ -191,10 +192,11 @@ Point light shadow mapping.
 
 ## Class Methods - Custom Shaders
 
-### `Shader.from_file(vertex_path, fragment_path)` → Shader
+### `Shader.for(vertex_path, fragment_path, source: :game)` → Shader
 
 Creates a custom shader from GLSL files. Results are cached.
 
 **Parameters:**
-- `vertex_path` (String) - Path to vertex shader file
-- `fragment_path` (String) - Path to fragment shader file
+- `vertex_path` (String) - Vertex shader filename (e.g. `"custom_vertex.glsl"`)
+- `fragment_path` (String) - Fragment shader filename (e.g. `"custom_frag.glsl"`)
+- `source` (Symbol) - `:game` (default) for your shaders, `:engine` for built-in engine shaders

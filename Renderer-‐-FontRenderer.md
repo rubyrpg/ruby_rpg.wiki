@@ -4,7 +4,7 @@ Renders text in 3D space.
 
 ```ruby
 Engine::Components::FontRenderer.create(
-  font: Engine::Font.create(font_file_path: "assets/fonts/arial.ttf"),
+  font: Engine::Font.for("assets/fonts/arial.ttf"),
   string: "Hello World"
 )
 ```
