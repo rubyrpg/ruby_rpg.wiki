@@ -41,7 +41,7 @@ def start
 end
 
 def update(delta_time)
-  @audio.play if Input.key_down?(GLFW::KEY_SPACE)
+  @audio.play if Input.key_down?(Engine::Input::KEY_SPACE)
 end
 ```
 

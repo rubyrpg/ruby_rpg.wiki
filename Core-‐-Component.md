@@ -18,7 +18,7 @@ class Spinner < Engine::Component
     game_object.rotation = Quaternion.from_euler(Vector[0, @total_rotation, 0])
 
     # Move forward when space is held
-    if Input.key?(GLFW::KEY_SPACE)
+    if Input.key?(Engine::Input::KEY_SPACE)
       direction = game_object.local_to_world_direction(Vector[0, 0, -1])
       game_object.pos += direction * delta_time * 5
     end

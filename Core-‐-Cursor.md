@@ -15,7 +15,7 @@ class FPSController < Engine::Component
 
   def update(delta_time)
     # Toggle pause with Escape
-    if Input.key_down?(GLFW::KEY_ESCAPE)
+    if Input.key_down?(Engine::Input::KEY_ESCAPE)
       @paused = !@paused
       @paused ? Engine::Cursor.enable : Engine::Cursor.disable
     end
