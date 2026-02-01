@@ -50,7 +50,7 @@ Components are Ruby classes that inherit from [`Engine::Component`](Core-‐-Com
 ```ruby
 class MouseSpinner < Engine::Component
   def update(delta_time)
-    delta = Input.mouse_delta
+    delta = Engine::Input.mouse_delta
     game_object.rotation *= Engine::Quaternion.from_euler(Vector[delta[1], delta[0], 0])
   end
 end
@@ -59,7 +59,7 @@ end
 Let's break down what's happening:
 
 - **`update(delta_time)`** - This method runs every frame. The engine calls it automatically.
-- **[`Input.mouse_delta`](Core-‐-Input)** - A Vector containing how many pixels the mouse moved since the last frame `[x, y]`.
+- **[`Engine::Input.mouse_delta`](Core-‐-Input)** - A Vector containing how many pixels the mouse moved since the last frame `[x, y]`.
 - **`game_object`** - The [GameObject](Core-‐-GameObject) this component is attached to. Every component has access to this.
 - **`game_object.rotation`** - A [Quaternion](Core-‐-Quaternion) representing the object's rotation.
 - **[`Quaternion.from_euler(Vector[x, y, z])`](Core-‐-Quaternion)** - Creates a rotation from angles in degrees around each axis.
@@ -102,13 +102,13 @@ class MouseSpinner < Engine::Component
   end
 
   def update(delta_time)
-    delta = Input.mouse_delta
+    delta = Engine::Input.mouse_delta
     game_object.rotation *= Engine::Quaternion.from_euler(Vector[delta[1], delta[0], 0])
   end
 end
 ```
 
-**`start`** runs once on the first frame the component is active - perfect for setup that needs the game running. **[`Engine::Cursor.disable`](Core-‐-Cursor)** locks the cursor to the center of the screen and hides it. `Input.mouse_delta` still works - it tells you how far the mouse *would* have moved.
+**`start`** runs once on the first frame the component is active - perfect for setup that needs the game running. **[`Engine::Cursor.disable`](Core-‐-Cursor)** locks the cursor to the center of the screen and hides it. `Engine::Input.mouse_delta` still works - it tells you how far the mouse *would* have moved.
 
 Run it again - now you can spin forever without the cursor escaping! Press Escape to quit.
 
@@ -125,9 +125,9 @@ class MouseSpinner < Engine::Component
   end
 
   def update(delta_time)
-    delta = Input.mouse_delta
+    delta = Engine::Input.mouse_delta
     game_object.rotation *= Engine::Quaternion.from_euler(
-      Vector[delta[1], delta[0], 0] * sensitivity
+      Vector[delta[1], delta[0], 0] * @sensitivity
     )
   end
 end
@@ -165,7 +165,7 @@ There are also:
 - `start` runs once on the first frame - use it for setup like locking the cursor
 - `update(delta_time)` runs every frame
 - [`Engine::Cursor.disable`](Core-‐-Cursor) locks and hides the cursor
-- [`Input.mouse_delta`](Core-‐-Input) gives you mouse movement even when the cursor is locked
+- [`Engine::Input.mouse_delta`](Core-‐-Input) gives you mouse movement even when the cursor is locked
 - [Quaternions](Core-‐-Quaternion) represent rotations - multiply them to combine
 - `serialize :attribute` makes component attributes configurable (see [Serialization](Serialization))
 - Always use `.create()` instead of `.new()`
