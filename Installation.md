@@ -1,37 +1,5 @@
 # Installation
 
-## Dependencies
-
-### macOS
-
-```bash
-brew install imagemagick
-```
-
-### Linux (Debian/Ubuntu)
-
-```bash
-sudo apt-get install libglfw3 libmagickwand-dev
-```
-
-### Linux (Fedora)
-
-```bash
-sudo dnf install glfw ImageMagick-devel
-```
-
-### Linux (Arch)
-
-```bash
-sudo pacman -S glfw imagemagick
-```
-
-### Windows
-
-Install ImageMagick from [imagemagick.org](https://imagemagick.org/script/download.php#windows).
-
-**Important:** During installation, check the box for "Install development headers and libraries for C and C++".
-
 ## Installing the gem
 
 Add `ruby_rpg` to your Gemfile:
@@ -52,15 +20,11 @@ Or install directly:
 gem install ruby_rpg
 ```
 
-## Troubleshooting
+## Platform-specific dependencies
 
-### RMagick fails to install
+### Linux
 
-Make sure ImageMagick is installed with development headers. See the [rmagick gem](https://github.com/rmagick/rmagick) for detailed instructions.
-
-### GLFW not found (Linux)
-
-Make sure libglfw3 is installed:
+You need GLFW installed:
 
 ```bash
 # Debian/Ubuntu
@@ -72,5 +36,54 @@ sudo dnf install glfw
 # Arch
 sudo pacman -S glfw
 ```
+
+### macOS / Windows
+
+No additional dependencies required.
+
+## Optional: Font importing
+
+If you want to import `.ttf` fonts using `bundle exec import`, you'll need ImageMagick and rmagick.
+
+### macOS
+
+```bash
+brew install imagemagick
+```
+
+### Linux
+
+```bash
+# Debian/Ubuntu
+sudo apt-get install libmagickwand-dev
+
+# Fedora
+sudo dnf install ImageMagick-devel
+
+# Arch
+sudo pacman -S imagemagick
+```
+
+### Windows
+
+Install ImageMagick from [imagemagick.org](https://imagemagick.org/script/download.php#windows).
+
+**Important:** During installation, check the box for "Install development headers and libraries for C and C++".
+
+### Then add rmagick to your Gemfile
+
+```ruby
+gem "rmagick"
+```
+
+## Troubleshooting
+
+### GLFW not found (Linux)
+
+Make sure libglfw3 is installed (see above).
+
+### RMagick fails to install
+
+Make sure ImageMagick is installed with development headers. See the [rmagick gem](https://github.com/rmagick/rmagick) for detailed instructions.
 
 If you find any issues please get in touch!
