@@ -125,6 +125,18 @@ All GameObjects that have this as their parent.
 
 ## Instance Methods - Coordinates
 
+### `world_pos` → Vector
+
+World space position of the object. Computed from the transform hierarchy - if this object has a parent, `world_pos` combines the parent's world position with this object's local position.
+
+```ruby
+parent = Engine::GameObject.create(pos: Vector[100, 0, 0])
+child = Engine::GameObject.create(pos: Vector[10, 0, 0], parent: parent)
+
+child.pos        # => Vector[10, 0, 0]  (local)
+child.world_pos  # => Vector[110, 0, 0] (world)
+```
+
 ### `world_to_local_coordinate(world)` → Vector
 
 Converts world space point to local space.

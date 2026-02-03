@@ -52,12 +52,12 @@ Set a gradient skybox with three colours:
 
 ```ruby
 Rendering::RenderPipeline.set_skybox_colors(
-  ground: [0.1, 0.1, 0.1],    # Colour below horizon
-  horizon: [0.3, 0.3, 0.4],   # Colour at horizon
-  sky: [0.1, 0.2, 0.4],       # Colour at zenith
-  ground_y: -0.3,             # Where ground starts (optional)
-  horizon_y: 0.0,             # Where horizon is (optional)
-  sky_y: 1.0                  # Where sky colour is full (optional)
+  ground: Vector[0.1, 0.1, 0.1],    # Colour below horizon
+  horizon: Vector[0.3, 0.3, 0.4],   # Colour at horizon
+  sky: Vector[0.1, 0.2, 0.4],       # Colour at zenith
+  ground_y: -0.3,                   # Where ground starts (optional)
+  horizon_y: 0.0,                   # Where horizon is (optional)
+  sky_y: 1.0                        # Where sky colour is full (optional)
 )
 ```
 
@@ -160,9 +160,9 @@ This helps identify performance bottlenecks.
 ```ruby
 # Skybox
 Rendering::RenderPipeline.set_skybox_colors(
-  ground: [0.05, 0.05, 0.05],
-  horizon: [0.2, 0.2, 0.3],
-  sky: [0.1, 0.15, 0.3]
+  ground: Vector[0.05, 0.05, 0.05],
+  horizon: Vector[0.2, 0.2, 0.3],
+  sky: Vector[0.1, 0.15, 0.3]
 )
 
 # A light
