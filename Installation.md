@@ -48,7 +48,13 @@ If you want to import `.ttf` fonts using `bundle exec import`, you'll need Image
 ### macOS
 
 ```bash
-brew install imagemagick
+brew install imagemagick-full
+```
+
+Note: The regular `imagemagick` formula lacks freetype support needed for TTF fonts. Since `imagemagick-full` is keg-only, install rmagick with:
+
+```bash
+PKG_CONFIG_PATH="/opt/homebrew/opt/imagemagick-full/lib/pkgconfig" bundle install
 ```
 
 ### Linux

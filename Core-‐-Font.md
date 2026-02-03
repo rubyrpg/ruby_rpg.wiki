@@ -2,7 +2,21 @@
 
 Used for text rendering via `Engine::Components::UI::FontRenderer` (UI text) or `Engine::Components::FontRenderer` (3D text). Uses metadata and texture atlas generated at import time.
 
-## Importing Fonts
+## Built-in Fonts
+
+The engine includes seven fonts ready to use:
+
+```ruby
+Engine::Font.open_sans       # Sans-serif (UI, general text)
+Engine::Font.noto_serif      # Serif (body text)
+Engine::Font.jetbrains_mono  # Monospace (code, numbers)
+Engine::Font.press_start_2p  # Pixel/retro (arcade, retro games)
+Engine::Font.bangers         # Display/comic (titles, action text)
+Engine::Font.caveat          # Handwritten (notes, casual UI)
+Engine::Font.oswald          # Condensed (headers, HUD)
+```
+
+## Importing Custom Fonts
 
 1. Place a `.ttf` font file in your assets folder:
    ```
@@ -68,6 +82,62 @@ Loads a font from imported data. Results are cached.
 **Parameters:**
 - `path` (String) - Path to font file relative to game root. Used to locate imported atlas and metrics.
 - `source` (Symbol) - `:game` (default) for your assets, `:engine` for built-in engine fonts.
+
+### `Font.open_sans` → Font
+
+Returns the built-in Open Sans font (sans-serif, proportional). Good for UI and general text.
+
+```ruby
+font = Engine::Font.open_sans
+```
+
+### `Font.noto_serif` → Font
+
+Returns the built-in Noto Serif font (serif, proportional). Good for body text and a more traditional look.
+
+```ruby
+font = Engine::Font.noto_serif
+```
+
+### `Font.jetbrains_mono` → Font
+
+Returns the built-in JetBrains Mono font (monospace). Good for code, numbers, and fixed-width layouts.
+
+```ruby
+font = Engine::Font.jetbrains_mono
+```
+
+### `Font.press_start_2p` → Font
+
+Returns the built-in Press Start 2P font (pixel/retro). Good for arcade and retro-style games.
+
+```ruby
+font = Engine::Font.press_start_2p
+```
+
+### `Font.bangers` → Font
+
+Returns the built-in Bangers font (display/comic). Good for titles and action text.
+
+```ruby
+font = Engine::Font.bangers
+```
+
+### `Font.caveat` → Font
+
+Returns the built-in Caveat font (handwritten). Good for notes and casual UI.
+
+```ruby
+font = Engine::Font.caveat
+```
+
+### `Font.oswald` → Font
+
+Returns the built-in Oswald font (condensed). Good for headers and HUD elements.
+
+```ruby
+font = Engine::Font.oswald
+```
 
 ---
 
