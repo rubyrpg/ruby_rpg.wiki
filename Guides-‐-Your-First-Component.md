@@ -1,3 +1,5 @@
+> 💻 [View the complete code for this guide](https://github.com/rubyrpg/hello_ruby_rpg/tree/main/guides/02_your_first_component)
+
 ## 🎯 What we're building
 
 In this guide we'll create a component that lets you spin a cube with your mouse. You'll learn:

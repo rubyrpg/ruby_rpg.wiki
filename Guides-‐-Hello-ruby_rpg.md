@@ -1,3 +1,5 @@
+> 💻 [View the complete code for this guide](https://github.com/rubyrpg/hello_ruby_rpg/tree/main/guides/01_hello_ruby_rpg)
+
 ## 📁 Setting up your project
 
 ```bash
