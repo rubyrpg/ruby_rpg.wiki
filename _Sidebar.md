@@ -37,6 +37,7 @@
 
 - [Component](Core-‐-Component)
 - [Cursor](Core-‐-Cursor)
+- [Debug](Core-‐-Debug)
 - [Debugging](Core-‐-Debugging)
 - [Font](Core-‐-Font)
 - [GameObject](Core-‐-GameObject)
