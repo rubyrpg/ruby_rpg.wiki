@@ -2,6 +2,8 @@
 
 [Installation](Installation)
 
+[Breaking the Meta - Haggis Ruby Workshop](Haggis-Ruby-Instructions)
+
 [Serialization](Serialization)
 
 [Rendering Pipeline](Rendering-‐-Pipeline-Overview)
