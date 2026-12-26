@@ -48,6 +48,23 @@ callbacks for a contact.
 Callbacks on the collider are explicit blocks; the engine does not scan
 components for magic `on_contact_*` methods.
 
+Callbacks are stored on the collider. If another component registers a callback
+and can be destroyed while the collider still exists, unregister it in that
+component's `destroy`:
+
+```ruby
+def start
+  @handle = @collider.contact_hit { |other| on_hit(other) }
+end
+
+def destroy
+  @collider.off_contact_hit(@handle) # pass no block to clear all contact_hit callbacks
+end
+```
+
+Dispatch stops for a collider as soon as it is destroyed, and destroying or
+resetting physics from inside a callback is safe.
+
 Events are enabled on colliders by default. Disable them per collider with
 `contact_events: false`, `sensor_events: false` or `hit_events: false`. Both
 shapes in a contact must have events enabled for Box3D to report them.
