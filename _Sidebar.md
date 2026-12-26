@@ -63,13 +63,6 @@
 </details>
 
 <details>
-<summary><strong>Physics</strong></summary>
-
-- [Rigidbody](Physics-‐-Rigidbody)
-
-</details>
-
-<details>
 <summary><strong>Post Processing</strong></summary>
 
 - [PostProcessingEffect](PostProcessing-‐-PostProcessingEffect)
