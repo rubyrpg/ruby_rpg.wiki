@@ -25,28 +25,28 @@ Event arrays describe the most recent physics step.
 `a`, `b`, `sensor` and `visitor` are the collider components involved.
 `point` and `normal` are `Vector` values.
 
-## Component callbacks
+## Collider callbacks
 
-Implement any of these methods on a collider or another component on the same
-GameObject (or on the owning body's GameObject):
+Register callbacks directly on a collider component:
 
 ```ruby
-def on_contact_begin(other)
-  # other is the other collider component
-end
+collider = Engine::Physics::Components::SphereCollider.create(radius: 0.5)
 
-def on_contact_end(other)
-end
-
-def on_contact_hit(other, point:, normal:, approach_speed:)
-end
-
-def on_sensor_begin(other)
-end
-
-def on_sensor_end(other)
-end
+collider.contact_begin { |other| ... }
+collider.contact_end   { |other| ... }
+collider.contact_hit   { |other, point:, normal:, approach_speed:| ... }
+collider.sensor_begin  { |other| ... }
+collider.sensor_end    { |other| ... }
 ```
+
+`other` is the other collider component involved in the event. `on_contact_begin`,
+`on_contact_end`, `on_contact_hit`, `on_sensor_begin` and `on_sensor_end` are
+aliases. Callbacks can be registered before or after the collider starts and are
+removed when the collider is destroyed. Both colliders receive their own
+callbacks for a contact.
+
+Callbacks on the collider are explicit blocks; the engine does not scan
+components for magic `on_contact_*` methods.
 
 Events are enabled on colliders by default. Disable them per collider with
 `contact_events: false`, `sensor_events: false` or `hit_events: false`. Both
