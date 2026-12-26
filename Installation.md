@@ -39,7 +39,25 @@ sudo pacman -S glfw
 
 ### macOS / Windows
 
-No additional dependencies required.
+No additional dependencies required beyond a C17 compiler and `make` for the
+`box3d_bindings` physics native extension (included with RubyInstaller's MSYS2
+toolchain on Windows, and Xcode command line tools on macOS).
+
+### Physics build tools
+
+`ruby_rpg` depends on the `box3d_bindings` gem, which compiles Box3D from source
+when installed. Make sure a C17 compiler and `make` are available:
+
+```bash
+# Debian/Ubuntu
+sudo apt-get install build-essential
+
+# Fedora
+sudo dnf install gcc make
+
+# Arch
+sudo pacman -S base-devel
+```
 
 ## Optional: Font importing
 
